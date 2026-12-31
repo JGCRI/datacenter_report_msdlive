@@ -1,0 +1,10 @@
+scenario_id,start_year,percentile_thres,trad_elas_year,non_trad_elas_year,diffusion,price_elas
+SD1,2023,0.3,2035,2035,predict,-0.4
+SD2,2022,0.3,2035,2035,predict,-0.4
+SD3,2024,0.3,2035,2035,predict,-0.4
+SD4,2023,0.3,2030,2030,predict,-0.4
+SD5,2023,0.3,2040,2040,predict,-0.4
+SD6,2023,0.3,2035,2035,const,-0.4
+SD7,2023,0.3,2035,2035,predict_1.5,-0.4
+SD8,2023,0.3,2035,2035,predict,-0.2
+SD9,2023,0.3,2035,2035,predict,-0.6
