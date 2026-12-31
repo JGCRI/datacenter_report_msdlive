@@ -19,7 +19,7 @@
 
 # 51 state codes (50 states + DC; Puerto Rico excluded)
 # US state maps (sf), saved once from the rmap package so rmap need not be installed
-us_maps <- readRDS(file.path(report_dir, 'data', 'rmap_us_maps.rds'))
+us_maps <- readRDS(file.path(report_dir, 'extdata', 'rmap_us_maps.rds'))
 
 gcam_state <- us_maps$mapUS52 %>%
   sf::st_drop_geometry() %>%
